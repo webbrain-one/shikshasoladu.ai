@@ -1,10 +1,12 @@
+
+
 # ShikshaSoladu.ai
 
 ShikshaSoladu.ai is an inclusive education platform that provides AI-assisted learning tools for students with disabilities. The platform currently offers dedicated experiences for blind and visually impaired learners and for deaf and hard-of-hearing learners, with the broader goal of supporting dyslexic and other differently-abled learners as well.
 
 ![Group 1437253789](https://github.com/user-attachments/assets/91bc74bc-9637-4a2c-83d5-39ead6a296b6)
 
-Live demo: https://sikhshasoladuai.vercel.app/
+Live demo: https://shikshasoladuai.vercel.app/
 
 ## Overview
 
